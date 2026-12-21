@@ -1,0 +1,29 @@
+=== Environment & Backend Check ===
+Actions: ['LEFT=0', 'STAY=1', 'RIGHT=2']
+PyTorch version: 2.16.0+cpu
+TensorFlow version: 2.22.0 | Keras backend: tensorflow
+Hyperparameters: alpha=0.1, gamma=0.99
+
+=== PyTorch q_new Updates ===
+Step 1 | s=0, a=RIGHT(2), r=+1.0, s'=1, done=False | Q_old=0.0000 -> Q_new=0.2188
+Step 2 | s=1, a=RIGHT(2), r=+2.0, s'=2, done=False | Q_old=1.2000 -> Q_new=1.6265
+Step 3 | s=2, a=STAY(1), r=-0.5, s'=2, done=False | Q_old=0.0000 -> Q_new=0.2965
+Step 4 | s=2, a=RIGHT(2), r=+10.0, s'=3, done=True  | Q_old=3.5000 -> Q_new=4.1500
+
+Final PyTorch Q-Table:
+[[0.     0.     0.2188]
+ [0.4    0.8    1.6265]
+ [0.     0.2965 4.15  ]
+ [0.     0.     0.    ]]
+
+=== TensorFlow / Keras q_new Updates ===
+Step 1 | s=0, a=RIGHT(2), r=+1.0, s'=1, done=False | Q_old=0.0000 -> Q_new=0.2188
+Step 2 | s=1, a=RIGHT(2), r=+2.0, s'=2, done=False | Q_old=1.2000 -> Q_new=1.6265
+Step 3 | s=2, a=STAY(1), r=-0.5, s'=2, done=False | Q_old=0.0000 -> Q_new=0.2965
+Step 4 | s=2, a=RIGHT(2), r=+10.0, s'=3, done=True  | Q_old=3.5000 -> Q_new=4.1500
+
+Final TensorFlow/Keras Q-Table:
+[[0.     0.     0.2188]
+ [0.4    0.8    1.6265]
+ [0.     0.2965 4.15  ]
+ [0.     0.     0.    ]]
